@@ -206,7 +206,7 @@ Return ONLY valid JSON with no markdown or code blocks with detailed feedback fo
         <div className="bg-gradient-to-r from-purple-900 to-blue-900 text-white p-6 shadow-lg">
           <div className="max-w-7xl mx-auto flex justify-between items-center">
             <div>
-              <h1 className="text-4xl font-bold">QuizMaster</h1>
+              <h1 className="text-4xl font-bold">TestMaster 123</h1>
               <p className="text-purple-200">AI-Powered Quiz Generation</p>
             </div>
             <button
